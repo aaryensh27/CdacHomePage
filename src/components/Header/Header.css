@@ -1,0 +1,102 @@
+/* Wrapper */
+.header-wrapper {
+  width: 100%;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Top Bar */
+.top-bar {
+  max-width: 1100px;
+  margin: auto;
+  padding: 1px 16px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.follow-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fb-btn {
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 3px;
+}
+
+.ln-btn {
+  background: #0077b5;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 3px;
+}
+
+.auth-links a {
+  margin: 0 8px;
+  color: #444;
+  text-decoration: none;
+}
+
+.auth-links a:hover {
+  text-decoration: underline;
+}
+
+/* Logo + Title */
+.main-header {
+  max-width: 1100px;
+  margin: auto;
+  padding: 1px 16px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cdac-logo {
+  width: 80px;
+  height: auto;
+}
+
+.titles h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.titles p {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Navigation Bar */
+.nav-bar {
+  background: #f36b1a;
+}
+
+.nav-bar ul {
+  max-width: 1100px;
+  /* margin: auto; */
+  padding: 12px 220px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  list-style: none;
+  color: white;
+  font-weight: 500;
+}
+
+.nav-bar li {
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.nav-bar li:hover {
+  text-decoration: underline;
+}
